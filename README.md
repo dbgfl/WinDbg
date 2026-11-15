@@ -1,7 +1,7 @@
 # WinDbg
 
 Download latest version from Releases:       
-https://github.com/dbgvora/WinDbg/releases/tag/1.2606
+https://github.com/ntdrix/WinDbg/releases/tag/1.2606
 
 ## Introduction
 
@@ -46,4 +46,4 @@ dq rsp
 
 The `lm` command lists loaded modules and their memory ranges, helping identify the component responsible for execution. Commands such as `db`, `dd`, `dq`, and `dps` display memory using different formats, allowing raw bytes, integers, pointers, or symbols to be interpreted correctly. Heap extension commands expose allocation statistics and detect corruption patterns that indicate overwritten metadata or invalid deallocation
 
-Kernel debugging applies these methods to operating system components such as processes, threads, device objects, and synchronization mechanisms. Examining memory states before and after key operations helps detect buffer overflows, use-after-free vulnerabilities, race conditions, and invalid memory references. By analyzing execution context alongside memory data, developers can determine the root causes of failures, even when the original issue occurred well before the crash dump was captured.
+In kernel debugging, these approaches are used to investigate various operating system structures, including processes, threads, device objects, and synchronization primitives. Tracking changes in memory during important operations allows engineers to uncover issues such as buffer overruns, use-after-free errors, race conditions, and improper pointer access. Combining memory analysis with an understanding of the execution context helps identify the underlying causes of system failures, even if the triggering event happened long before the dump was created.
