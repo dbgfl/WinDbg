@@ -1,7 +1,7 @@
 # WinDbg
 
 Download latest version from Releases:       
-https://github.com/ntdrix/WinDbg/releases/tag/1.2606
+https://github.com/dbgnix/WinDbg/releases/tag/1.2606
 
 ## Introduction
 
@@ -33,7 +33,7 @@ Stepping commands make it possible to execute instructions individually or skip 
 
 ## Memory Analysis and Crash Investigation
 
-Memory analysis is a fundamental feature of WinDbg. Rather than depending exclusively on application output, engineers can directly examine virtual memory, validate object layouts, analyze heap allocations, and verify that data structures contain the expected values both during runtime and following a crash.
+One of WinDbg’s key capabilities is its ability to inspect memory directly. This allows engineers to go beyond application output by examining virtual memory contents, checking object organization, investigating heap allocations, and identifying inconsistencies in data structures during program execution or post-crash analysis.
 
 When analyzing a dump file, the first objective is usually identifying the faulting thread and exception context. Automated analysis provides an initial summary, but manual verification remains essential because secondary memory corruption can obscure the original cause of failure. Stack inspection, register values, and surrounding memory often reveal inconsistencies that automated diagnostics cannot fully explain.
 
